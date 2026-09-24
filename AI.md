@@ -28,7 +28,7 @@ The filename matcher pre-filters local candidates first: only images whose simil
 
 | Provider | Type | Default model | API key |
 |----------|------|---------------|---------|
-| [OpenRouter](AI-Providers#openrouter) | Cloud | `qwen/qwen3.7-flash` | Required |
+| [OpenRouter](AI-Providers#openrouter) | Cloud | `google/gemma-4-26b-a4b-it` | Required |
 | [OpenAI](AI-Providers#openai) | Cloud | `gpt-4o-mini` | Required |
 | [Anthropic](AI-Providers#anthropic) | Cloud | `claude-sonnet-4-5` | Required |
 | [Gemini](AI-Providers#gemini) | Cloud | `gemini-2.5-flash` | Required |
