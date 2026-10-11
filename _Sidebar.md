@@ -14,6 +14,7 @@
 - [Google Custom Search API](User-Guide-Google-API)
 - [Image Handling](User-Guide-Image-Handling)
 - [Missing Covers List](User-Guide-Missing-Covers)
+- [Screenshots](User-Guide-Screenshots)
 
 **AI Vision Assist**
 - [AI Vision Assist](AI)
@@ -32,6 +33,8 @@
 - [Supported Extensions](Configuration-Extensions)
 - [Data Storage](Configuration-Data-Storage)
 - [Logs & Diagnostics](Configuration-Logs)
+- [Bug Reports](Configuration-Bug-Reports)
+- [Privacy](Configuration-Privacy)
 
 **Reference**
 - [Command-Line Arguments](Reference-Command-Line)
